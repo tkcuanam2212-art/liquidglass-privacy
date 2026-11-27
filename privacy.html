@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — LiquidGlass Suite</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b14;
+      --surface: rgba(16, 20, 34, 0.72);
+      --border: rgba(255, 255, 255, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6ee7ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 18px 64px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 18% 16%, rgba(110, 231, 255, 0.22), transparent 44%),
+        radial-gradient(circle at 84% 22%, rgba(139, 92, 246, 0.22), transparent 46%),
+        radial-gradient(circle at 50% 88%, rgba(16, 185, 129, 0.16), transparent 48%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 34px 32px;
+      background: var(--surface);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 18px 48px rgba(0, 0, 0, 0.45);
+    }
+
+    .kicker {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(110, 231, 255, 0.12);
+      border: 1px solid rgba(110, 231, 255, 0.30);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+      padding-bottom: 6px;
+    }
+
+    p, li {
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 13px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #a5f3fc;
+    }
+
+    .highlight-box {
+      margin: 18px 0;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(110, 231, 255, 0.08);
+      border: 1px solid rgba(110, 231, 255, 0.24);
+      color: #e2e8f0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="kicker">Microsoft Edge Add-on • Privacy Policy</span>
+    <h1>LiquidGlass Suite — Privacy Policy</h1>
+    <p class="meta">Effective Date: November 27, 2026 • Version 1.0.0</p>
+
+    <div class="highlight-box">
+      <strong>Summary:</strong> LiquidGlass Suite does not collect, track, sell, or share any personal data. All settings and custom wallpapers remain strictly local in your browser.
+    </div>
+
+    <h2>1. Local-Only Data Storage</h2>
+    <ul>
+      <li><strong><code>chrome.storage.local</code>:</strong> Stores your Liquid Glass visual settings (blur, opacity, radius, accent color, theme), feature toggles, Element Picker CSS selectors, and JSON presets locally on your device.</li>
+      <li><strong><code>IndexedDB (LGMediaDB)</code>:</strong> Stores custom wallpaper images, GIFs, and videos (up to 30 MB per file) uploaded through the local Media Hub. Uploaded media is never transmitted to any server.</li>
+      <li><strong><code>chrome.storage.session</code>:</strong> Caches public API responses by YouTube video ID for 15 minutes to reduce duplicate requests and clears automatically when the browser session ends.</li>
+    </ul>
+
+    <h2>2. Optional Third-Party Public API Requests</h2>
+    <p>
+      External network requests occur <strong>only</strong> when you actively enable the corresponding YouTube utility while watching a video:
+    </p>
+    <ul>
+      <li><strong>Return YouTube Dislike (<code>https://returnyoutubedislikeapi.com</code>):</strong> Receives only the public 11-character YouTube video ID when <em>Show Dislike Count (RYD)</em> is enabled.</li>
+      <li><strong>SponsorBlock (<code>https://sponsor.ajay.app</code>):</strong> Receives only the public 11-character YouTube video ID and selected segment categories when <em>SponsorBlock Auto-Skip</em> is enabled.</li>
+    </ul>
+    <p>
+      No cookies, browsing history, user accounts, Facebook messages, or personally identifiable information are ever collected or sent.
+    </p>
+
+    <h2>3. Zero Tracking &amp; No Ad-Blocking</h2>
+    <ul>
+      <li>No analytics, telemetry, tracking scripts, or remote code execution.</li>
+      <li>Does not block, hide, or modify advertisements on YouTube or Facebook.</li>
+    </ul>
+
+    <h2>4. Managing or Removing Your Data</h2>
+    <p>
+      You can reset all settings inside the extension popup (<strong>Presets → Reset Default</strong>), delete custom wallpapers inside <strong>Media Hub</strong>, or uninstall the extension at any time to permanently erase all locally stored data.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      If you have any questions about this privacy policy, please contact: <code>[YOUR_SUPPORT_EMAIL@example.com]</code>
+    </p>
+  </main>
+</body>
+</html>
